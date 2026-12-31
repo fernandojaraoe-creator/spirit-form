@@ -1,0 +1,30 @@
+{
+  "name": "spirit-by-rama",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.11.0"
+  },
+  "scripts": {
+    "start": "node src/server.ts",
+    "reset-password": "node src/server.ts --reset-password",
+    "check": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "test:ui": "node tests/browser.ts"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/multipart": "^10.1.10",
+    "fastify": "^5.12.10",
+    "fflate": "^0.8.4",
+    "nodemailer": "^11.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/nodemailer": "^8.0.2",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}
